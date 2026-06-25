@@ -49,7 +49,7 @@ export const metadata: Metadata = {
       "Portfolio của Hứa Thịnh Hưng — IT Executive tại HUSSIO. Chuyên phát triển website Shopify, frontend Next.js, tối ưu SEO/CRO và xây dựng tự động hóa bằng AI.",
     images: [
       {
-        url: "/opengraph-image",
+        url: "/og.webp",
         width: 1200,
         height: 630,
         alt: "Hứa Thịnh Hưng — IT Executive & Shopify / Frontend Developer",
@@ -61,7 +61,7 @@ export const metadata: Metadata = {
     title: "Hứa Thịnh Hưng — IT Executive & Shopify / Frontend Developer",
     description:
       "Portfolio của Hứa Thịnh Hưng — IT Executive tại HUSSIO. Chuyên phát triển website Shopify, frontend Next.js, tối ưu SEO/CRO và xây dựng tự động hóa bằng AI.",
-    images: ["/opengraph-image"],
+    images: ["/og.webp"],
   },
   robots: {
     index: true,

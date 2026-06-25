@@ -1,0 +1,12 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "porfolio_ceo",
+      "runtimeExecutable": "corepack",
+      "runtimeArgs": ["pnpm@9.3.0", "dev"],
+      "port": 3000,
+      "autoPort": true
+    }
+  ]
+}
