@@ -12,28 +12,28 @@ export const PORTFOLIO_CONTENT = [
     name: "Tự động hóa Lookbook AI",
     description:
       "Hệ thống dựng lookbook sản phẩm từ một ảnh gốc bằng ComfyUI, FLUX và ChatGPT — chuẩn hóa prompt, giữ đúng chất liệu và màu sắc sản phẩm, rút ngắn quy trình sản xuất hình ảnh xuống còn vài phút.",
-    img: "/images/abstract-2.png",
+    img: "/images/abstract-2.webp",
     url: "#",
   },
   {
     name: "Workflow Automation với n8n",
     description:
       "Tự động hóa quy trình vận hành nội dung: Google Drive → AI xử lý → lưu trữ → thông báo Telegram. Giảm thao tác thủ công và chuẩn hóa luồng sản xuất content cho team.",
-    img: "/images/abstract-3.png",
+    img: "/images/abstract-3.webp",
     url: "#",
   },
   {
     name: "Tối ưu SEO & CRO cho hussio.com",
     description:
       "Cải thiện technical SEO, tốc độ tải trang và Core Web Vitals; phân tích hành vi khách hàng để đề xuất cải tiến giúp tăng traffic tự nhiên và tỉ lệ chuyển đổi.",
-    img: "/images/abstract-4.png",
+    img: "/images/abstract-4.webp",
     url: "#",
   },
   {
     name: "HUSSIO Brand OS & Prompt OS",
     description:
       "Xây dựng hệ thống tài liệu thương hiệu và thư viện prompt AI nội bộ, chuẩn hóa tone giọng và quy trình sáng tạo nội dung cho toàn bộ đội ngũ HUSSIO.",
-    img: "/images/abstract-5.png",
+    img: "/images/abstract-5.webp",
     url: "#",
   },
   {
